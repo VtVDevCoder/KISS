@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - master
+      - test/device-build
   pull_request:
 
 concurrency:
